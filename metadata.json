@@ -1,0 +1,5 @@
+
+{
+  "name": "Network Topology Visualizer",
+  "description": "An interactive, graph-based computer network simulation. It visualizes network structures with devices as nodes and weighted communication links as edges, rendered using D3.js for dynamic, force-directed layouts."
+}
